@@ -116,7 +116,7 @@ flowchart TD
 
 | Box | Code |
 |---|---|
-| CloudFront site | CDK stack in [`infra/`](https://github.com/BlueFin605/rokuremote/tree/master/infra), deployed by Home's `deploy-rokuremote.yml` |
+| CloudFront site | CDK stack in [`infra/`](https://github.com/BlueFin605/rokuremote/tree/master/infra), deployment configuration is kept outside this repo |
 | ESP32 serves UI | static handler `/*` in [`esp32/main/http_server.cpp`](https://github.com/BlueFin605/rokuremote/blob/master/esp32/main/http_server.cpp) |
 | Same-origin detection | `detectDefaultUrl` in [`proxy.service.ts`](https://github.com/BlueFin605/rokuremote/blob/master/app/src/app/services/proxy.service.ts) — hostname `roku-proxy`, `roku-proxy.local` or `192.168.*` with no port |
 | Service worker | enabled only for non-dev, non-native builds — [`app.config.ts`](https://github.com/BlueFin605/rokuremote/blob/master/app/src/app/app.config.ts) |

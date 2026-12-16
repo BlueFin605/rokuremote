@@ -44,8 +44,7 @@ running natively. `APP_VERSION` is a build-time constant in
   installs PWAs from HTTPS and the proxy is plain HTTP. Config is
   `app/capacitor.config.ts`; private listening runs as a foreground service
   (`app/src/app/services/native-background.service.ts`). The signed APK is
-  built by the `build-android` job in Home's `deploy-rokuremote.yml` and
-  published to `/android/latest/roku-remote.apk` on the site (S3 +
+  built outside this repo and published to `/android/latest/roku-remote.apk` on the site (S3 +
   CloudFront); the setup screen links to it. PR/push CI
   (`.github/workflows/build.yml`) builds a debug APK artifact.
   **Over-the-air updates:** the app embeds `@capgo/capacitor-updater` in
